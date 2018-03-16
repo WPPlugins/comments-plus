@@ -7,10 +7,22 @@
 	 */
 
 	require(WBCR_CMP_PLUGIN_DIR . '/admin/pages/comments.php');
+	require(WBCR_CMP_PLUGIN_DIR . '/admin/pages/delete-comments.php');
 
 	if( !defined('LOADING_COMMENTS_PLUS_AS_ADDON') ) {
 		require(WBCR_CMP_PLUGIN_DIR . '/admin/pages/more-features.php');
 	}
+
+	function wbcr_cmp_rating_widget_url($page_url, $plugin_name)
+	{
+		if( $plugin_name == 'wbcr_comments_plus' ) {
+			return 'https://goo.gl/v4QkW5';
+		}
+
+		return $page_url;
+	}
+
+	add_filter('wbcr_factory_imppage_rating_widget_url', 'wbcr_cmp_rating_widget_url', 10, 2);
 
 	function wbcr_cmp_group_options($options)
 	{
@@ -54,8 +66,8 @@
 	function wbcr_cmp_allow_quick_mods($mods)
 	{
 		$mods['disable_all_comments'] = array(
-			'title' => __('Disable all comments', 'comments-plus'),
-			'icon' => 'fa-comments-o'
+			'title' => __('One click disable all comments', 'comments-plus'),
+			'icon' => 'dashicons-testimonial'
 		);
 		
 		return $mods;

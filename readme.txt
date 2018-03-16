@@ -109,8 +109,13 @@ If you want to help with the translation, please contact me through this site or
 
 == Screenshots ==
 1. Control panel
+2. Comments clearing
 
 == Changelog ==
+= 1.0.5 =
+* Added a new feature: Added page for cleaning comments
+* Fixed: Bugs with Woocommerce
+
 = 1.0.4 =
 * Update plugin core
 * Fixed bug reduced plugin weight.

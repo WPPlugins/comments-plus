@@ -200,8 +200,14 @@
 			$disabled_post_types = $this->getDisabledPostTypes();
 			if( get_current_screen()->id == 'options-discussion' && !empty($disabled_post_types) ) {
 				$names = array();
-				foreach($disabled_post_types as $type)
-					$names[$type] = get_post_type_object($type)->labels->name;
+				foreach($disabled_post_types as $type) {
+					$type_object = get_post_type_object($type);
+					if( empty($type_object) ) {
+						continue;
+					}
+					$names[$type] = $type_object->labels->name;
+				}
+
 				?>
 				<script>
 					jQuery(document).ready(function($) {
@@ -390,7 +396,7 @@
 				return;
 			}
 
-			wp_enqueue_style('wbcr-comments-plus-url-span', WBCR_CMP_PLUGIN_URL . '/assets/css/url-span.css', array(), $wbcr_comments_plus_plugin->version, false);
+			wp_enqueue_style('wbcr-comments-plus-url-span', WBCR_CMP_PLUGIN_URL . '/assets/css/url-span.css', array(), $wbcr_comments_plus_plugin->version);
 			wp_enqueue_script('wbcr-comments-plus-url-span', WBCR_CMP_PLUGIN_URL . '/assets/js/url-span.js', array(), $wbcr_comments_plus_plugin->version, true);
 		}
 	}

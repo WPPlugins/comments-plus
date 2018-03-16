@@ -3,6 +3,10 @@
  * @author Alex Kovalev <alex.kovalevv@gmail.com> 
  * @copyright Alex Kovalev 23.08.2017 
  */
+#WBCR .updated,
+#WBCR .notice {
+  display: none !important;
+}
 #WBCR .wbcr-factory-impressive-page-template-000 {
   position: relative;
   /**
@@ -66,9 +70,28 @@
 }
 #WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-inner-wrap {
   margin-left: 230px;
-  padding: 120px 0 20px 20px;
+  padding: 80px 0 0 0;
   vertical-align: top;
   background: #fff;
+}
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-inner-wrap .nav-tab-wrapper,
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-inner-wrap h2.nav-tab-wrapper,
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-inner-wrap h1.nav-tab-wrapper {
+  border: 0;
+}
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-inner-wrap .nav-tab-active {
+  background: #f7f7f7;
+}
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-inner-wrap .nav-tab:first-child {
+  margin-left: 80px;
+}
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-inner-wrap .nav-tab:hover {
+  background: #f7f7f7;
+}
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-inner-wrap .nav-tab:active,
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-inner-wrap .nav-tab:focus {
+  box-shadow: none;
+  outline: none;
 }
 #WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-header {
   position: absolute;
@@ -80,10 +103,6 @@
   background-color: #32373c;
   color: #fff;
   border-radius: 5px 5px 0 0;
-}
-#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-header .updated,
-#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-header .notice {
-  display: none !important;
 }
 #WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-header .wbcr-factory-header-logo {
   float: left;
@@ -206,6 +225,15 @@
 #WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-content-section.wbcr-fullwidth {
   width: 100%;
 }
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-content-section .nav-tab-wrapper {
+  margin-top: 15px;
+}
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-content-section .wbcr-factory-content {
+  background: #f7f7f7;
+  padding: 40px 20px;
+  border: 1px solid #dad8d8;
+  box-shadow: -1px 0px 1px rgba(0, 0, 0, 0.1);
+}
 #WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-right-sidebar-section {
   width: 40%;
   padding: 20px;
@@ -241,7 +269,7 @@
   display: inline-block;
   width: 16px;
   height: 16px;
-  line-height: 15px;
+  line-height: 13px;
   padding: 0;
   font-size: 11px;
   text-align: center;
@@ -266,6 +294,22 @@
   vertical-align: middle;
   margin-bottom: 5px;
 }
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-sidebar-widget #wbcr-factory-paypal-donation-form input[type="image"] {
+  display: block;
+  margin: 30px auto 0;
+  outline: none;
+}
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-sidebar-widget #wbcr-factory-paypal-donation-form input[type="image"] :focus,
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-sidebar-widget #wbcr-factory-paypal-donation-form input[type="image"] :active {
+  box-shadow: none;
+}
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-sidebar-widget #wbcr-factory-paypal-donation-form .wbcr-factory-donation-price {
+  font-size: 50px;
+  margin-top: 30px;
+  text-align: center;
+  font-weight: 600;
+  color: #8BC34A;
+}
 #WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-more_features .wbcr-factory-feature-box {
   min-height: 240px;
   margin-bottom: 20px;
@@ -274,9 +318,12 @@
   padding: 30px;
   border: 1px solid #f3f1e7;
 }
-#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-more_features .wbcr-factory-feature-box .fa {
-  font-size: 40px;
+#WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-more_features .wbcr-factory-feature-box .dashicons {
+  width: 50px;
+  height: 50px;
+  font-size: 50px;
   color: #FFC107;
+  line-height: normal;
 }
 #WBCR .wbcr-factory-impressive-page-template-000 .wbcr-factory-page-more_features .wbcr-factory-feature-box h3 {
   color: #7b6111;
