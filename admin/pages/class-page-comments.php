@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * @copyright (c) 2018 Webraftic Ltd
  */
-class WbcrCmp_CommentsPage extends Wbcr_FactoryClearfy212_PageBase {
+class WbcrCmp_CommentsPage extends WBCR\Factory_Templates_103\Pages\PageBase {
 
 	/**
 	 * {@inheritDoc}
@@ -52,9 +52,9 @@ class WbcrCmp_CommentsPage extends Wbcr_FactoryClearfy212_PageBase {
 	 *
 	 * @author Alexander Kovalev <alex.kovalevv@gmail.com>
 	 *
-	 * @param \Wbcr_Factory420_Plugin $plugin
+	 * @param \Wbcr_Factory446_Plugin $plugin
 	 */
-	public function __construct( Wbcr_Factory420_Plugin $plugin ) {
+	public function __construct( Wbcr_Factory446_Plugin $plugin ) {
 		$this->menu_title                  = __( 'Disable comments', 'comments-plus' );
 		$this->page_menu_short_description = __( 'Manage site comments', 'comments-plus' );
 
@@ -62,6 +62,7 @@ class WbcrCmp_CommentsPage extends Wbcr_FactoryClearfy212_PageBase {
 			$this->internal                   = false;
 			$this->menu_target                = 'options-general.php';
 			$this->add_link_to_plugin_actions = true;
+			$this->show_search_options_form = false;
 		}
 
 		parent::__construct( $plugin );
@@ -78,7 +79,7 @@ class WbcrCmp_CommentsPage extends Wbcr_FactoryClearfy212_PageBase {
 	 * @return string
 	 */
 	public function getPageTitle() {
-		return __( 'General', 'comments-plus' );
+		return defined( 'LOADING_COMMENTS_PLUS_AS_ADDON' ) ? __( 'Comments', 'comments-plus' ) : __( 'General', 'comments-plus' );
 	}
 
 	/**

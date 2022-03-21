@@ -14,13 +14,13 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms418_ColumnsHolder') ) {
+	if( !class_exists('Wbcr_FactoryForms443_ColumnsHolder') ) {
 		/**
 		 * Columns Holder
 		 *
 		 * @since 1.0.0
 		 */
-		class Wbcr_FactoryForms418_ColumnsHolder extends Wbcr_FactoryForms418_Holder {
+		class Wbcr_FactoryForms443_ColumnsHolder extends Wbcr_FactoryForms443_Holder {
 
 			/**
 			 * A holder type.

@@ -4,7 +4,7 @@
 	 * Url Control
 	 *
 	 * Main options:
-	 * @see FactoryForms418_TextboxControl
+	 * @see FactoryForms443_TextboxControl
 	 *
 	 * @author Alex Kovalev <alex.kovalevv@gmail.com>
 	 * @copyright (c) 2018, Webcraftic Ltd
@@ -18,9 +18,9 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms418_UrlControl') ) {
+	if( !class_exists('Wbcr_FactoryForms443_UrlControl') ) {
 
-		class Wbcr_FactoryForms418_UrlControl extends Wbcr_FactoryForms418_TextboxControl {
+		class Wbcr_FactoryForms443_UrlControl extends Wbcr_FactoryForms443_TextboxControl {
 
 			public $type = 'url';
 

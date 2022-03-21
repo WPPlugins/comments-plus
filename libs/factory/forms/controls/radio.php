@@ -21,9 +21,9 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms418_RadioControl') ) {
+	if( !class_exists('Wbcr_FactoryForms443_RadioControl') ) {
 
-		class Wbcr_FactoryForms418_RadioControl extends Wbcr_FactoryForms418_Control {
+		class Wbcr_FactoryForms443_RadioControl extends Wbcr_FactoryForms443_Control {
 
 			public $type = 'radio';
 

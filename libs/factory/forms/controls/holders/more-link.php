@@ -14,14 +14,14 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms418_MoreLinkHolder') ) {
+	if( !class_exists('Wbcr_FactoryForms443_MoreLinkHolder') ) {
 
 		/**
 		 * Collapsed Group Holder
 		 *
 		 * @since 1.0.0
 		 */
-		class Wbcr_FactoryForms418_MoreLinkHolder extends Wbcr_FactoryForms418_Holder {
+		class Wbcr_FactoryForms443_MoreLinkHolder extends Wbcr_FactoryForms443_Holder {
 
 			/**
 			 * A holder type.
