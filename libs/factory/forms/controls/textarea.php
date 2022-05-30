@@ -20,9 +20,9 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms443_TextareaControl') ) {
+	if( !class_exists('Wbcr_FactoryForms451_TextareaControl') ) {
 
-		class Wbcr_FactoryForms443_TextareaControl extends Wbcr_FactoryForms443_Control {
+		class Wbcr_FactoryForms451_TextareaControl extends Wbcr_FactoryForms451_Control {
 
 			public $type = 'textarea';
 

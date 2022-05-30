@@ -13,13 +13,13 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms443_TabItemHolder') ) {
+	if( !class_exists('Wbcr_FactoryForms451_TabItemHolder') ) {
 		/**
 		 * Tab Item Control Holder
 		 *
 		 * @since 1.0.0
 		 */
-		class Wbcr_FactoryForms443_TabItemHolder extends Wbcr_FactoryForms443_Holder {
+		class Wbcr_FactoryForms451_TabItemHolder extends Wbcr_FactoryForms451_Holder {
 
 			/**
 			 * A holder type.

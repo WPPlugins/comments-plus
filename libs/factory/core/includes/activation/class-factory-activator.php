@@ -19,16 +19,16 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * @since 1.0.0
  */
-abstract class Wbcr_Factory446_Activator {
+abstract class Wbcr_Factory454_Activator {
 
 	/**
 	 * Curent plugin.
 	 *
-	 * @var Wbcr_Factory446_Plugin
+	 * @var Wbcr_Factory454_Plugin
 	 */
 	public $plugin;
 
-	public function __construct( Wbcr_Factory446_Plugin $plugin ) {
+	public function __construct( Wbcr_Factory454_Plugin $plugin ) {
 		$this->plugin = $plugin;
 	}
 

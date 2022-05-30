@@ -22,9 +22,9 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms443_WpEditorControl') ) {
+	if( !class_exists('Wbcr_FactoryForms451_WpEditorControl') ) {
 
-		class Wbcr_FactoryForms443_WpEditorControl extends Wbcr_FactoryForms443_Control {
+		class Wbcr_FactoryForms451_WpEditorControl extends Wbcr_FactoryForms451_Control {
 
 			public $type = 'wp-editor';
 
@@ -42,7 +42,7 @@
 				}
 
 				if( !isset($this->options['tinymce']['content_css']) ) {
-					$this->options['tinymce']['content_css'] = FACTORY_FORMS_443_URL . '/assets/css/editor.css';
+					$this->options['tinymce']['content_css'] = FACTORY_FORMS_451_URL . '/assets/css/editor.css';
 				}
 			}
 
@@ -64,7 +64,9 @@
 						'textarea_name' => $name_on_form,
 						'wpautop' => false,
 						'teeny' => true,
-						'tinymce' => $this->getOption('tinymce', array())
+						'tinymce' => $this->getOption('tinymce', array()),
+						'editor_height' => 213, // In pixels, takes precedence and has no default value
+						'textarea_rows' => 10,  // Has no visible effect if editor_height is set, default is 20
 					)); ?>
 				</div>
 			<?php

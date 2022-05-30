@@ -12,14 +12,14 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * @copyright (c) 2017 Webraftic Ltd
  */
-class WbcrCmp_ConfigComments extends WBCR\Factory_Templates_103\Configurate {
+class WbcrCmp_ConfigComments extends WBCR\Factory_Templates_106\Configurate {
 
 	private $modified_types = [];
 
 	/**
-	 * @param Wbcr_Factory446_Plugin $plugin
+	 * @param Wbcr_Factory454_Plugin $plugin
 	 */
-	public function __construct( Wbcr_Factory446_Plugin $plugin ) {
+	public function __construct( Wbcr_Factory454_Plugin $plugin ) {
 		parent::__construct( $plugin );
 		$this->plugin = $plugin;
 	}

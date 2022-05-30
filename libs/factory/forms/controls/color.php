@@ -20,9 +20,9 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms443_ColorControl') ) {
+	if( !class_exists('Wbcr_FactoryForms451_ColorControl') ) {
 
-		class Wbcr_FactoryForms443_ColorControl extends Wbcr_FactoryForms443_Control {
+		class Wbcr_FactoryForms451_ColorControl extends Wbcr_FactoryForms451_Control {
 
 			public $type = 'color';
 

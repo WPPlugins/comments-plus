@@ -14,9 +14,9 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms443_PaddingsEditorControl') ) {
+	if( !class_exists('Wbcr_FactoryForms451_PaddingsEditorControl') ) {
 
-		class Wbcr_FactoryForms443_PaddingsEditorControl extends Wbcr_FactoryForms443_Control {
+		class Wbcr_FactoryForms451_PaddingsEditorControl extends Wbcr_FactoryForms451_Control {
 
 			public $type = 'paddings-editor';
 
@@ -67,7 +67,7 @@
 					</div>
 					<div class="factory-slider-container">
 						<label class="factory-title">
-							<?php _e('Select a side and move the slider to set up:', 'wbcr_factory_forms_443') ?>
+							<?php _e('Select a side and move the slider to set up:', 'wbcr_factory_forms_451') ?>
 						</label>
 
 						<div class="factory-slider">

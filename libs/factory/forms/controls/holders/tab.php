@@ -14,14 +14,14 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms443_TabHolder') ) {
+	if( !class_exists('Wbcr_FactoryForms451_TabHolder') ) {
 
 		/**
 		 * Tab Control Holder
 		 *
 		 * @since 1.0.0
 		 */
-		class Wbcr_FactoryForms443_TabHolder extends Wbcr_FactoryForms443_Holder {
+		class Wbcr_FactoryForms451_TabHolder extends Wbcr_FactoryForms451_Holder {
 
 			/**
 			 * A holder type.
@@ -44,7 +44,7 @@
 			 *
 			 * @since 1.0.0
 			 * @param mixed[] $options A holder options.
-			 * @param FactoryForms443_Form $form A parent form.
+			 * @param FactoryForms451_Form $form A parent form.
 			 */
 			public function __construct($options, $form)
 			{
@@ -88,7 +88,7 @@
 								$tab_icon = $element->options['icon'];
 							}
 
-							$builder = new Wbcr_FactoryForms443_HtmlAttributeBuilder();
+							$builder = new Wbcr_FactoryForms451_HtmlAttributeBuilder();
 
 							$builder->addCssClass('factory-tab-item-header');
 							$builder->addCssClass('factory-tab-item-header-' . $element->getName());
