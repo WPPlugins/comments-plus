@@ -10,11 +10,11 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @author        Alex Kovalev <alex.kovalevv@gmail.com>
  * @copyright (c) 19.02.2018, Webcraftic
  */
-class WCM_Plugin extends Wbcr_Factory454_Plugin {
+class WCM_Plugin extends Wbcr_Factory456_Plugin {
 
 	/**
 	 * @see self::app()
-	 * @var Wbcr_Factory454_Plugin
+	 * @var Wbcr_Factory456_Plugin
 	 */
 	private static $app;
 
@@ -59,7 +59,7 @@ class WCM_Plugin extends Wbcr_Factory454_Plugin {
 	 * Используется для получения настроек плагина, информации о плагине, для доступа к вспомогательным
 	 * классам.
 	 *
-	 * @return \Wbcr_Factory454_Plugin|\WCM_Plugin
+	 * @return \Wbcr_Factory456_Plugin|\WCM_Plugin
 	 */
 	public static function app() {
 		return self::$app;
