@@ -1,9 +1,9 @@
 <?php
 
-namespace WBCR\Factory_456\Premium;
+namespace WBCR\Factory_465\Premium;
 
 use Exception;
-use Wbcr_Factory456_Plugin;
+use Wbcr_Factory465_Plugin;
 
 // Exit if accessed directly
 if( !defined('ABSPATH') ) {
@@ -21,7 +21,7 @@ if( !defined('ABSPATH') ) {
 abstract class Provider {
 
 	/**
-	 * @var Wbcr_Factory456_Plugin
+	 * @var Wbcr_Factory465_Plugin
 	 */
 	protected $plugin;
 
@@ -38,10 +38,10 @@ abstract class Provider {
 	/**
 	 * Provider constructor.
 	 *
-	 * @param Wbcr_Factory456_Plugin $plugin
+	 * @param Wbcr_Factory465_Plugin $plugin
 	 * @param array $settings
 	 */
-	public function __construct(Wbcr_Factory456_Plugin $plugin, array $settings)
+	public function __construct(Wbcr_Factory465_Plugin $plugin, array $settings)
 	{
 		$this->plugin = $plugin;
 		$this->settings = $settings;
@@ -244,7 +244,7 @@ abstract class Provider {
 	abstract public function get_billing_cycle();
 
 	/**
-	 * @return \WBCR\Factory_456\Premium\Interfaces\License
+	 * @return \WBCR\Factory_465\Premium\Interfaces\License
 	 */
 	abstract public function get_license();
 

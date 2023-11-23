@@ -1,6 +1,6 @@
 <?php
 
-namespace WBCR\Factory_Templates_108;
+namespace WBCR\Factory_Templates_115;
 
 /**
  * Class Search options

@@ -4,11 +4,11 @@
  * Plugin URI: https://webcraftic.com
  * Description: Allows administrators to globally disable comments on their site. Comments can be disabled for individual record types.
  * Author: Webcraftic <wordpress.webraftic@gmail.com>
- * Version: 1.1.6
+ * Version: 1.1.7
  * Text Domain: comments-plus
  * Domain Path: /languages/
  * Author URI: https://webcraftic.com
- * Framework Version: FACTORY_456_VERSION
+ * Framework Version: FACTORY_465_VERSION
  */
 
 // Exit if accessed directly
@@ -68,15 +68,15 @@ $wcm_plugin_info = array(
 
 	// FRAMEWORK MODULES
 	'load_factory_modules' => array(
-		array('libs/factory/bootstrap', 'factory_bootstrap_457', 'admin'),
-		array('libs/factory/forms', 'factory_forms_453', 'admin'),
-		array('libs/factory/pages', 'factory_pages_455', 'admin'),
-		array('libs/factory/templates', 'factory_templates_108', 'all'),
-		array('libs/factory/adverts', 'factory_adverts_133', 'admin')
+		array('libs/factory/bootstrap', 'factory_bootstrap_466', 'admin'),
+		array('libs/factory/forms', 'factory_forms_462', 'admin'),
+		array('libs/factory/pages', 'factory_pages_465', 'admin'),
+		array('libs/factory/templates', 'factory_templates_115', 'all'),
+		array('libs/factory/adverts', 'factory_adverts_142', 'admin')
 	)
 );
 
-$wcm_compatibility = new Wbcr_Factory456_Requirements(__FILE__, array_merge($wcm_plugin_info, array(
+$wcm_compatibility = new Wbcr_Factory465_Requirements(__FILE__, array_merge($wcm_plugin_info, array(
 	'plugin_already_activate' => defined('WCM_PLUGIN_ACTIVE'),
 	'required_php_version' => '5.4',
 	'required_wp_version' => '4.2.0',
