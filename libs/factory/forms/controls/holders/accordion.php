@@ -13,13 +13,13 @@
 	if( !defined('ABSPATH') ) {
 		exit;
 	}
-	if( !class_exists('Wbcr_FactoryForms462_AccordionHolder') ) {
+	if( !class_exists('Wbcr_FactoryForms469_AccordionHolder') ) {
 		/**
 		 * Tab Control Holder
 		 *
 		 * @since 1.0.0
 		 */
-		class Wbcr_FactoryForms462_AccordionHolder extends Wbcr_FactoryForms462_Holder {
+		class Wbcr_FactoryForms469_AccordionHolder extends Wbcr_FactoryForms469_Holder {
 
 			/**
 			 * A holder type.

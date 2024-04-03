@@ -14,13 +14,13 @@
 		exit;
 	}
 
-	if( !class_exists('Wbcr_FactoryForms462_DivHolder') ) {
+	if( !class_exists('Wbcr_FactoryForms469_DivHolder') ) {
 		/**
 		 * Div Control Holder
 		 *
 		 * @since 1.0.0
 		 */
-		class Wbcr_FactoryForms462_DivHolder extends Wbcr_FactoryForms462_Holder {
+		class Wbcr_FactoryForms469_DivHolder extends Wbcr_FactoryForms469_Holder {
 
 			/**
 			 * A holder type.
