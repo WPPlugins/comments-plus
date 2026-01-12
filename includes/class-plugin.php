@@ -10,11 +10,11 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @author        Alex Kovalev <alex.kovalevv@gmail.com>
  * @copyright (c) 19.02.2018, Webcraftic
  */
-class WCM_Plugin extends Wbcr_Factory474_Plugin {
+class WCM_Plugin extends Wbcr_Factory480_Plugin {
 
 	/**
 	 * @see self::app()
-	 * @var Wbcr_Factory474_Plugin
+	 * @var Wbcr_Factory480_Plugin
 	 */
 	private static $app;
 
@@ -48,6 +48,28 @@ class WCM_Plugin extends Wbcr_Factory474_Plugin {
 		}
 
 		add_action( 'plugins_loaded', [ $this, 'plugins_loaded' ] );
+
+		// Wordpress 6.7 fix
+		add_action( 'init', function () {
+			if ( is_admin() ) {
+				$this->register_pages();
+			}
+		} );
+
+		add_filter( 'themeisle_sdk_products', array( __CLASS__, 'register_sdk' ) );
+	}
+
+	/**
+	 * Register product into SDK.
+	 *
+	 * @param array $products All products.
+	 *
+	 * @return array Registered product.
+	 */
+	public static function register_sdk( $products ) {
+		$products[] = WCM_PLUGIN_FILE;
+
+		return $products;
 	}
 
 	/**
@@ -59,7 +81,7 @@ class WCM_Plugin extends Wbcr_Factory474_Plugin {
 	 * Используется для получения настроек плагина, информации о плагине, для доступа к вспомогательным
 	 * классам.
 	 *
-	 * @return \Wbcr_Factory474_Plugin|\WCM_Plugin
+	 * @return \Wbcr_Factory480_Plugin|\WCM_Plugin
 	 */
 	public static function app() {
 		return self::$app;
@@ -70,9 +92,7 @@ class WCM_Plugin extends Wbcr_Factory474_Plugin {
 	 * @throws \Exception
 	 */
 	public function plugins_loaded() {
-		if ( is_admin() ) {
-			$this->register_pages();
-		}
+
 	}
 
 	/**
@@ -91,7 +111,6 @@ class WCM_Plugin extends Wbcr_Factory474_Plugin {
 
 		self::app()->registerPage( 'WbcrCmp_CommentsPage', $admin_path . '/class-page-comments.php' );
 		self::app()->registerPage( 'WbcrCmp_DeleteCommentsPage', $admin_path . '/class-page-delete-comments.php' );
-		self::app()->registerPage( 'WbcrCmp_MoreFeaturesPage', $admin_path . '/class-page-more-features.php' );
 	}
 
 	/**

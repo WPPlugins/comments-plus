@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'WCM_PLUGIN_ACTIVE' ) ) {
-	define( 'WCM_PLUGIN_VERSION', '1.1.9' );
+	define( 'WCM_PLUGIN_VERSION', '1.2.0' );
 	define( 'WCM_TEXT_DOMAIN', 'comments-plus' );
 	define( 'WCM_PLUGIN_ACTIVE', true );
 
@@ -40,7 +40,7 @@ if ( ! defined( 'WCM_PLUGIN_ACTIVE' ) ) {
 		new WCM_Plugin();
 	} catch( Exception $e ) {
 		$wcm_plugin_error_func = function () use ( $e ) {
-			$error = sprintf( "The %s plugin has stopped. <b>Error:</b> %s Code: %s", 'Webcraftic Disable Comments', $e->getMessage(), $e->getCode() );
+			$error = sprintf( "The %s plugin has stopped. <b>Error:</b> %s Code: %s", 'Disable Comments', $e->getMessage(), $e->getCode() );
 			echo '<div class="notice notice-error"><p>' . $error . '</p></div>';
 		};
 

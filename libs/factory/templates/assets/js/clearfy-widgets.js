@@ -1,14 +1,8 @@
 jQuery(function($) {
 	$('#wbcr-factory-subscribe-widget__subscribe-form').submit(function(e) {
 		e.preventDefault();
-		var agree = $(this).find('[name=agree_terms]:checked'),
-			pluginName = $('#wbcr-factory-subscribe-widget__plugin-name').val(),
-			email = $('#wbcr-factory-subscribe-widget__email').val(),
-			groupId = $('#wbcr-factory-subscribe-widget__group-id').val();
-
-		if( agree.length === 0 ) {
-			return;
-		}
+		const pluginName = $('#wbcr-factory-subscribe-widget__plugin-name').val();
+		const email = $('#wbcr-factory-subscribe-widget__email').val();
 
 		$.ajax({
 			method: "POST",
@@ -17,7 +11,6 @@ jQuery(function($) {
 			data: {
 				action: 'wbcr-clearfy-subscribe-for-' + pluginName,
 				email: email,
-				group_id: groupId,
 				plugin_name: pluginName,
 				_wpnonce: $(this).data('nonce')
 			},
@@ -25,9 +18,9 @@ jQuery(function($) {
 				if( !response || !response.success ) {
 					if( response.data ) {
 						console.log(response.data.error_message);
-						noticeId = $.wbcr_factory_templates_127.app.showNotice('Error: [' + response.data.error_message + ']', 'danger');
+						noticeId = $.wbcr_factory_templates_134.app.showNotice('Error: [' + response.data.error_message + ']', 'danger');
 						setTimeout(function() {
-							$.wbcr_factory_templates_127.app.hideNotice(noticeId);
+							$.wbcr_factory_templates_134.app.hideNotice(noticeId);
 						}, 5000);
 					} else {
 						console.log(response);
@@ -39,7 +32,7 @@ jQuery(function($) {
 				if( response.data ) {
 					$(".wbcr-factory-subscribe-widget__text").hide();
 
-					if( response.data.subscribed ) {
+					if( response.success ) {
 						$(".wbcr-factory-subscribe-widget__text--success").show();
 					} else {
 						$(".wbcr-factory-subscribe-widget__text--success2").show();
@@ -52,9 +45,9 @@ jQuery(function($) {
 				console.log(xhr.responseText);
 				console.log(thrownError);
 
-				var noticeId = $.wbcr_factory_templates_127.app.showNotice('Error: [' + thrownError + '] Status: [' + xhr.status + '] Error massage: [' + xhr.responseText + ']', 'danger');
+				var noticeId = $.wbcr_factory_templates_134.app.showNotice('Error: [' + thrownError + '] Status: [' + xhr.status + '] Error massage: [' + xhr.responseText + ']', 'danger');
 				setTimeout(function() {
-					$.wbcr_factory_templates_127.app.hideNotice(noticeId);
+					$.wbcr_factory_templates_134.app.hideNotice(noticeId);
 				}, 5000);
 			}
 		});
